@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>My City</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<header>
+		<p> Contents:<br> <a href="index.html">Main menu</a> |
+			<a href="my-cv.html">My CV</a> | 
+			<a href="passions.html">My various Interests</a> | 
+			<a href="booksfilms.html">My favourite Books and Films</a> | 
+			<a href="my-IUT.html">A little more about my IUT</a> </p>
+		<h1>My City</h1>
+	</header>
+	<nav>
+		<ul>
+			<li><a href="#plan"> Plan of the city (image)</a></li>
+        	<li><a href="#audio"> Presentation of the city (audio)</a></li>
+      	</ul>
+	</nav>
+	<main>
+		<!-- NOTES: CE QU'IL MANQUE A FAIRE:
+		Les 2 vidéos + Audio (X)
+		Toute cette page (✓)
+		Tout le css (X)
+		Mise en linge sur GitHub (X) -->
+		<section id = "plan">
+			<h3>City plan (Clickable image)(click areas postions' hints below)</h3>
+			<img src="images/clickable.jpg" alt="City plan" usemap="#city" width="1508" height="1508">
+			<map name="city">
+				<area shape="rect" coords="584,911,654,835" href="http://www.clg-mozart-boisdarcy.ac-versailles.fr" alt="Middle School" target="_blank" rel="noopener">
+				<area shape="rect" coords="530,566,618,489" href="https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Leu-Saint-Gilles_de_Bois-d%27Arcy" alt="Church" target="_blank" rel="noopener">
+				<area shape="rect" coords="719,165,797,96" href="https://www.ecuriesdeboisdarcy.fr" alt="Equestrian Center" target="_blank" rel="noopener">
+				<area shape="rect" coords="856,630,1237,13" href="https://fr.wikipedia.org/wiki/For%C3%AAt_de_Bois-d'Arcy" alt="Forest" target="_blank" rel="noopener">
+				<area shape="circle" coords="947,1336,60" href="https://www.e.leclerc/mag/e-leclerc-bois-d-arcy?srsltid=AY6E960ORqzlycyJG4Kc9rWdwbAdJbUgdR57zYWqp6xG2AUO5Vh6Xl_S" alt="Shopping Center" target="_blank" rel="noopener">
+				<area shape="poly" coords="1071,897,1264,769,1236,660,1025,711" href="https://fr.wikipedia.org/wiki/Centre_p%C3%A9nitentiaire_de_Bois-d%27Arcy" alt="Penitential Center" target="_blank" rel="noopener">
+				<area shape="poly" coords="1186,959,1313,863,1247,794,1147,871" href="https://en.wikipedia.org/wiki/Fort_de_Bois-d%27Arcy" alt="Film Archives" target="_blank" rel="noopener">
+				<area shape="poly" coords="478,434,566,366,537,341,467,387" href="https://www.geneanet.org/cimetieres/collection/14195-cimetiere-de-bois-d-arcy" alt="Cemetary" target="_blank" rel="noopener">
+				<!-- voir fichier images/clickable_references.jpg pour visibilité plus claire des zones -->
+			</map>
+			<p><strong>Hints:</strong><br><em> E3;4 | C;D5 | G6;C8 | I7;G8 | I4 | I8 | L6;7 <br>Note: links to pages in English if available (only one)</em></p>
+		</section>
+		
+		<section id="audio">
+			<h3>Presentation of the city (Audio file)</h3>
+			<audio controls>
+				<source src="audio/presentation.mp3" type="audio/mpeg" />
+			</audio>
+		</section>
+	</main>
+	<footer>
+		<a href="#top">Going back up</a>
+		<p>&copy; REDOUANE Yacine / Website SAE.04 </p>
+	</footer>
+</body>
+</html>
